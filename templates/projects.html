@@ -17,36 +17,26 @@
           <article class="project">
             <div class="project-rail">
               <span class="rec-index">01</span>
-              <span class="status">Live on the App Store</span>
+              <span class="status status-quiet">2025</span>
             </div>
             <div class="project-body">
-              <h2 class="project-title">Amoki</h2>
-              <p class="project-copy">My girlfriend and I kept logging and rating our dates, but with my lack of Excel expertise and my unwillingness to fix that, I figured launching an app couldn&rsquo;t be that hard. So I built one. You can log activities, rate them, and keep a record of them.</p>
+              <h2 class="project-title"><a class="project-title-link" target="_blank" rel="noopener noreferrer" href="{{ asset('assets/projects/RANNIS___Technical_Final_Paper.pdf') }}">MELD Research</a></h2>
+              <p class="project-copy">A multimodal ensemble of lightweight 1D-CNNs for sleep-stage classification. I designed a genetic algorithm to search kernel sizes, and co-authored the full technical report for <span lang="is">Rann&iacute;s</span>.</p>
 
               <div class="project-meta">
                 <div class="tags">
-                  <span class="tag">SwiftUI</span>
-                  <span class="tag">iOS</span>
-                  <span class="tag">Supabase</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">NumPy</span>
                 </div>
               </div>
 
               <div class="project-links">
-                {% if amoki_app_store_url %}
-                <a class="link-action" href="{{ amoki_app_store_url }}" target="_blank" rel="noopener noreferrer">Download on the App Store{{ ext() }}</a>
-                {% endif %}
-                <a class="link-action" href="{{ url_for('amoki') }}">About Amoki</a>
+                <a class="link-action" target="_blank" rel="noopener noreferrer" href="{{ asset('assets/projects/RANNIS___Technical_Final_Paper.pdf') }}">Read the report{{ ext() }}</a>
               </div>
 
-              <div class="project-media project-media-brand">
-                <div class="brand-strip">
-                  <img src="{{ asset('assets/projects/amoki-app-icon.png') }}" alt="" width="36" height="36">
-                  <span>Amoki - Shared Memory Journal</span>
-                </div>
-                <div class="amoki-shots">
-                  <img src="{{ asset('assets/projects/amoki-reveal.png') }}" alt="Amoki&rsquo;s shared score reveal screen" loading="lazy">
-                  <img src="{{ asset('assets/projects/amoki-stats.png') }}" alt="Amoki&rsquo;s shared activity statistics screen" loading="lazy">
-                </div>
+              <div class="project-media project-media-pad">
+                <img class="doc-cover" src="{{ asset('assets/projects/meld-report-cover.jpg') }}" alt="First page of the MELD technical report" loading="lazy">
               </div>
             </div>
           </article>
@@ -97,26 +87,36 @@
           <article class="project">
             <div class="project-rail">
               <span class="rec-index">03</span>
-              <span class="status status-quiet">2025</span>
+              <span class="status">Live on the App Store</span>
             </div>
             <div class="project-body">
-              <h2 class="project-title"><a class="project-title-link" target="_blank" rel="noopener noreferrer" href="{{ asset('assets/projects/RANNIS___Technical_Final_Paper.pdf') }}">MELD Research</a></h2>
-              <p class="project-copy">A multimodal ensemble of lightweight 1D-CNNs for sleep-stage classification. I designed a genetic algorithm to search kernel sizes, and co-authored the full technical report for <span lang="is">Rann&iacute;s</span>.</p>
+              <h2 class="project-title">Amoki</h2>
+              <p class="project-copy">My girlfriend and I kept logging and rating our dates, but with my lack of Excel expertise and my unwillingness to fix that, I figured launching an app couldn&rsquo;t be that hard. So I built one. You can log activities, rate them, and keep a record of them.</p>
 
               <div class="project-meta">
                 <div class="tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">PyTorch</span>
-                  <span class="tag">NumPy</span>
+                  <span class="tag">SwiftUI</span>
+                  <span class="tag">iOS</span>
+                  <span class="tag">Supabase</span>
                 </div>
               </div>
 
               <div class="project-links">
-                <a class="link-action" target="_blank" rel="noopener noreferrer" href="{{ asset('assets/projects/RANNIS___Technical_Final_Paper.pdf') }}">Read the report{{ ext() }}</a>
+                {% if amoki_app_store_url %}
+                <a class="link-action" href="{{ amoki_app_store_url }}" target="_blank" rel="noopener noreferrer">Download on the App Store{{ ext() }}</a>
+                {% endif %}
+                <a class="link-action" href="{{ url_for('amoki') }}">About Amoki</a>
               </div>
 
-              <div class="project-media project-media-pad">
-                <img class="doc-cover" src="{{ asset('assets/projects/meld-report-cover.jpg') }}" alt="First page of the MELD technical report" loading="lazy">
+              <div class="project-media project-media-brand">
+                <div class="brand-strip">
+                  <img src="{{ asset('assets/projects/amoki-app-icon.png') }}" alt="" width="36" height="36">
+                  <span>Amoki - Shared Memory Journal</span>
+                </div>
+                <div class="amoki-shots">
+                  <img src="{{ asset('assets/projects/amoki-reveal.png') }}" alt="Amoki&rsquo;s shared score reveal screen" loading="lazy">
+                  <img src="{{ asset('assets/projects/amoki-stats.png') }}" alt="Amoki&rsquo;s shared activity statistics screen" loading="lazy">
+                </div>
               </div>
             </div>
           </article>
